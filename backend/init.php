@@ -1,6 +1,6 @@
 <?php
 
-$db = new SQLite3('db.sqlite'); 
+$db = new SQLite3(__DIR__ . '/db.sqlite');
 
 $query = "CREATE TABLE IF NOT EXISTS Products (
     id INTEGER PRIMARY KEY AUTOINCREMENT,

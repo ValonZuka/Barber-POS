@@ -1,7 +1,7 @@
 <?php
 header('Content-Type: application/json');
 try {
-    $db = new SQLite3('db.sqlite');
+    $db = new SQLite3(__DIR__ . '/db.sqlite');
     $result = $db->query("SELECT * FROM Products WHERE barcode = '1234567890123'");
     $row = $result->fetchArray(SQLITE3_ASSOC);
     if ($row) {

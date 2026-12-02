@@ -1,7 +1,7 @@
 <?php    
 header('Content-Type: application/json');    
 try {    
-    $db = new SQLite3('db.sqlite');    
+    $db = new SQLite3(__DIR__ . '/db.sqlite');
     $data = json_decode(file_get_contents('php://input'), true);    
     $barcode = $data['barcode'];    
   
